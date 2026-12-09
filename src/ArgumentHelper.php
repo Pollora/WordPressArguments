@@ -14,14 +14,14 @@ trait ArgumentHelper
     /**
      * Raw post type args.
      *
-     * @var array<array-key, mixed>|null
+     * @var array<string, mixed>|null
      */
     private $rawArgs;
 
     /**
      * Set the raw arguments for the method.
      *
-     * @param  array<array-key, mixed>  $rawArgs  The raw arguments to be set.
+     * @param  array<string, mixed>  $rawArgs  The raw arguments to be set.
      * @return self Returns the instance of the object for method chaining.
      */
     public function setRawArgs(array $rawArgs): self
@@ -34,7 +34,7 @@ trait ArgumentHelper
     /**
      * Get the raw arguments
      *
-     * @return array<array-key, mixed>|null The raw arguments, or null if not set
+     * @return array<string, mixed>|null The raw arguments, or null if not set
      */
     public function getRawArgs(): ?array
     {
