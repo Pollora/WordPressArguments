@@ -1,0 +1,4 @@
+# The harness thresholds and baselines change only through a human (rule QA-02).
+/.harness.json @ogorzalka
+/phpstan-baseline.neon @ogorzalka
+/api-surface.json @ogorzalka
